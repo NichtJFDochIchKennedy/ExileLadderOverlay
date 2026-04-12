@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1 - Validation
+
+- Self signed certificate
+
+- VirusTotal improvements
+
 ## v0.3.0 - The Setup Update
 
 - Windows Installer
